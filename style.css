@@ -1,0 +1,7 @@
+:root{--bg1:#07142b;--accent:#06d6a0;--player:#ffd166}
+html,body{height:100%;margin:0;font-family:Segoe UI,Inter,Arial;background:linear-gradient(180deg,var(--bg1),#071e3a);display:flex;align-items:center;justify-content:center}
+#game{width:720px;height:540px;background:linear-gradient(180deg,#0f2a4a,#051124);border-radius:12px;box-shadow:0 16px 40px rgba(2,6,23,.7)}
+#ui{position:fixed;top:18px;left:18px;color:#fff;display:flex;gap:12px;align-items:center}
+#title{font-weight:700;font-size:18px}
+#score{font-weight:600}
+#start{background:var(--accent);border:0;padding:8px 12px;border-radius:8px;color:#04201b;font-weight:700;cursor:pointer}
